@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Contact | Sort It</title>
+<meta name="description" content="Tell Sort It what needs sorting. Send a brief and the studio replies within 24 hours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body id="top">
+<header class="nav"><div class="wrap"><a class="logo" href="index.html" aria-label="Sort It home"><svg viewBox="0 0 48 40" fill="none" aria-hidden="true"><rect x="3" y="3" width="26" height="26" stroke="#B9A3CE" stroke-width="5"/><circle cx="40" cy="31" r="5.5" fill="#B9A3CE"/></svg></a><nav class="links" aria-label="Main"><a href="work.html">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav><a class="btn nav-cta" href="contact.html">Start a project</a><button class="menu" type="button" aria-expanded="false">Menu</button></div></header>
+<main>
+
+<section><div class="wrap"><div class="eyebrow"><i>(05)</i><b>Contact</b></div><h1 class="h1" style="margin:18px 0 48px;max-width:1100px">Tell us what<br>needs sorting<span class="dot"></span></h1>
+<div class="two"><form id="f" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="edb4cd4c-ee86-4233-9e72-cfcb195cd08d">
+<input type="hidden" name="subject" value="New booking request">
+<input type="hidden" name="Services"><input type="hidden" name="Budget">
+<label class="field"><span class="label">Name</span><input name="name" placeholder="Your name" required autocomplete="name"></label>
+<label class="field"><span class="label">Phone</span><input name="Phone" type="tel" placeholder="+00 00000 00000" required autocomplete="tel"></label>
+<label class="field"><span class="label">Email</span><input name="email" type="email" placeholder="you@company.com" autocomplete="email"></label>
+<label class="field"><span class="label">Company / project</span><input name="Company" placeholder="Optional"></label>
+<div class="field"><span class="label">What are we sorting?</span><div class="tags" id="svc"><button type="button" class="tag" aria-pressed="false">Brand film</button><button type="button" class="tag" aria-pressed="false">Ad shoot</button><button type="button" class="tag" aria-pressed="false">Event</button><button type="button" class="tag" aria-pressed="false">Fashion</button><button type="button" class="tag" aria-pressed="false">Music video</button><button type="button" class="tag" aria-pressed="false">Wedding</button><button type="button" class="tag" aria-pressed="false">Corporate</button><button type="button" class="tag" aria-pressed="false">Documentary</button><button type="button" class="tag" aria-pressed="false">Product</button><button type="button" class="tag" aria-pressed="false">Creative direction</button></div></div>
+<div class="field"><span class="label">Budget range</span><div class="tags" id="bud"><button type="button" class="tag" aria-pressed="false">Under 1L</button><button type="button" class="tag" aria-pressed="false">1–3L</button><button type="button" class="tag" aria-pressed="false">3–10L</button><button type="button" class="tag" aria-pressed="false">10L +</button><button type="button" class="tag" aria-pressed="false">Not sure yet</button></div></div>
+<label class="field"><span class="label">The brief</span><textarea name="message" required placeholder="Tell us the idea, the date, the audience."></textarea></label>
+<p id="err" role="alert" hidden></p>
+<div style="margin-top:36px"><button class="btn" id="btn" type="submit">Send brief</button></div>
+</form>
+<aside><div class="ph" style="aspect-ratio:411/300"><span>Studio / portrait still</span></div>
+<div class="info" style="margin-top:28px">
+<div><span class="label">Email</span><a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></div>
+<div><span class="label">Phone</span><a href="tel:+000000000000">+00 00000 00000</a></div>
+<div><span class="label">Studio</span><p>City, Country</p></div>
+<div><span class="label">Social</span><p>Instagram · Vimeo · YouTube · LinkedIn</p></div>
+</div><p class="bs">Typical reply: within 24 hours.</p></aside></div></div></section>
+
+</main>
+<footer><div class="wrap"><div class="fcols">
+<div><a class="logo" href="index.html" aria-label="Sort It home"><svg viewBox="0 0 48 40" fill="none" aria-hidden="true"><rect x="3" y="3" width="26" height="26" stroke="#B9A3CE" stroke-width="5"/><circle cx="40" cy="31" r="5.5" fill="#B9A3CE"/></svg></a><p>We Sort your vision.</p></div>
+<div><h4>Navigate</h4><a href="work.html">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+<div><h4>Follow</h4><a href="#">Instagram</a><a href="#">Vimeo</a><a href="#">YouTube</a><a href="#">LinkedIn</a></div>
+<div><h4>Studio</h4><a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a><p>+00 00000 00000</p><p>City, Country</p></div>
+</div><div class="base"><span>© 2026 Sort It. — Premium Creative Production House</span><span><a href="privacy.html">Privacy</a> · <a href="#top">Back to top</a></span></div></div></footer>
+<dialog id="reel"><div class="dialog-in"><h2>Showreel<span class="dot"></span></h2><p>The reel file is not in this build yet. Replace this placeholder with the 2026 showreel when it is ready.</p><form method="dialog"><button class="btn inverse">Close</button></form></div></dialog>
+<script src="assets/site.js"></script>
+</body>
+</html>
