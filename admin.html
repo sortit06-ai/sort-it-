@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin | Sort It</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@800&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/admin.css">
+</head>
+<body>
+<div id="login" class="login">
+  <h1>Sort It admin</h1>
+  <p class="note" id="login-note">Sign in to edit the website.</p>
+  <label><span>Password</span><input id="password" type="password" autocomplete="current-password"></label>
+  <p class="err" id="login-error" hidden></p>
+  <button class="btn" id="login-btn" type="button">Open dashboard</button>
+</div>
+<div id="app" hidden>
+  <header class="bar">
+    <h1>Dashboard</h1>
+    <div><a href="index.html">View site</a></div>
+  </header>
+  <div class="layout">
+    <nav id="tabs">
+      <button type="button" data-tab="studio" aria-current="true">Studio</button>
+      <button type="button" data-tab="home">Home</button>
+      <button type="button" data-tab="work">Work</button>
+      <button type="button" data-tab="services">Services</button>
+      <button type="button" data-tab="about">About</button>
+      <button type="button" data-tab="publish">Publish</button>
+    </nav>
+    <main>
+      <p id="status" class="note"></p>
+      <section class="panel on" data-panel="studio"></section>
+      <section class="panel" data-panel="home"></section>
+      <section class="panel" data-panel="work"></section>
+      <section class="panel" data-panel="services"></section>
+      <section class="panel" data-panel="about"></section>
+      <section class="panel" data-panel="publish"></section>
+      <div class="actions">
+        <button class="btn" id="save" type="button">Save changes</button>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="assets/admin.js"></script>
+</body>
+</html>

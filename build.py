@@ -58,7 +58,7 @@ FOOT = f'''<footer><div class="wrap"><div class="fcols">
 <div><h4>Navigate</h4>{"".join(f'<a href="{h}">{n}</a>' for n, h in LINKS)}</div>
 <div><h4>Follow</h4><a href="#">Instagram</a><a href="#">Vimeo</a><a href="#">YouTube</a><a href="#">LinkedIn</a></div>
 <div><h4>Studio</h4><a href="mailto:{EMAIL}">{EMAIL}</a><p>{PHONE}</p><p>{CITY}</p></div>
-</div><div class="base"><span>© 2026 Sort It. — Premium Creative Production House</span><span><a href="privacy.html">Privacy</a> · <a href="#top">Back to top</a></span></div></div></footer>'''
+</div><div class="base"><span>© 2026 Sort It. — Premium Creative Production House</span><span><a href="admin.html">Admin</a> · <a href="privacy.html">Privacy</a> · <a href="#top">Back to top</a></span></div></div></footer>'''
 
 
 def page(fn, title, body, active="", overlay=False, dark=False, desc="Sort It turns ideas into films, photographs and live moments.", page_id=""):
@@ -81,6 +81,7 @@ def page(fn, title, body, active="", overlay=False, dark=False, desc="Sort It tu
 </main>
 {FOOT}
 <dialog id="reel"><div class="dialog-in"><h2>Showreel<span class="dot"></span></h2><p>The reel file is not in this build yet. Replace this placeholder with the 2026 showreel when it is ready.</p><form method="dialog"><button class="btn inverse">Close</button></form></div></dialog>
+<script src="assets/content.js"></script>
 <script src="assets/site.js"></script>
 </body>
 </html>

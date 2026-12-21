@@ -1,0 +1,238 @@
+{
+  "studio": {
+    "name": "Sort It",
+    "tagline": "We Sort your vision.",
+    "email": "hello@yourdomain.com",
+    "phone": "+00 00000 00000",
+    "city": "City, Country",
+    "socials": [
+      {
+        "label": "Instagram",
+        "url": "#"
+      },
+      {
+        "label": "Vimeo",
+        "url": "#"
+      },
+      {
+        "label": "YouTube",
+        "url": "#"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "#"
+      }
+    ]
+  },
+  "home": {
+    "headline": "We sort\nyour vision",
+    "kicker": "Premium creative production house",
+    "reelMeta": "00:00:00:00 \u2014 Reel 2026",
+    "intro": "We are an independent production house. We turn ideas into films, photographs and live moments that hold attention and outlast the campaign.",
+    "introMobile": "We turn ideas into films, photographs and live moments that hold attention.",
+    "heroImage": "",
+    "showreel": "",
+    "showreelLabel": "Play showreel \u2014 01:30",
+    "clients": [
+      "Client logo 01",
+      "Client logo 02",
+      "Client logo 03",
+      "Client logo 04",
+      "Client logo 05",
+      "Client logo 06"
+    ]
+  },
+  "projects": [
+    {
+      "title": "Project Title 01",
+      "category": "Brand film \u2014 Client",
+      "year": "2026",
+      "filter": "commercial",
+      "home": true,
+      "image": ""
+    },
+    {
+      "title": "Project Title 02",
+      "category": "Fashion editorial \u2014 Client",
+      "year": "2025",
+      "filter": "fashion",
+      "home": true,
+      "image": ""
+    },
+    {
+      "title": "Project Title 03",
+      "category": "Music video \u2014 Artist",
+      "year": "2025",
+      "filter": "music",
+      "home": true,
+      "image": ""
+    },
+    {
+      "title": "Project Title 04",
+      "category": "Event aftermovie \u2014 Festival",
+      "year": "2025",
+      "filter": "events",
+      "home": true,
+      "image": ""
+    },
+    {
+      "title": "Project Title 05",
+      "category": "Mini documentary",
+      "year": "2025",
+      "filter": "documentary",
+      "home": false,
+      "image": ""
+    },
+    {
+      "title": "Project Title 06",
+      "category": "Wedding film",
+      "year": "2024",
+      "filter": "weddings",
+      "home": false,
+      "image": ""
+    }
+  ],
+  "services": [
+    {
+      "title": "Commercial & Brand Films",
+      "description": "Story-led films for launches, campaigns and brand worlds.",
+      "tags": [
+        "Concept",
+        "Direction",
+        "Post"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Advertisement Shoots",
+      "description": "Fast, precise shoots built around one clear idea.",
+      "tags": [
+        "TVC",
+        "Digital",
+        "Cut-downs"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Events & Aftermovies",
+      "description": "Coverage that carries the energy home.",
+      "tags": [
+        "Festivals",
+        "Launches",
+        "Aftermovies"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Fashion & Editorial",
+      "description": "Image-making with a point of view.",
+      "tags": [
+        "Lookbooks",
+        "Editorials",
+        "Campaigns"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Music Videos",
+      "description": "Visuals that give a record its face.",
+      "tags": [
+        "Music videos",
+        "Visualisers",
+        "Artist stills"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Wedding Films & Photography",
+      "description": "Unhurried, honest, cinematic. Made to be revisited.",
+      "tags": [
+        "Films",
+        "Photography",
+        "Albums"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Corporate Films",
+      "description": "Interviews and brand films with real people in them.",
+      "tags": [
+        "Interviews",
+        "Culture films",
+        "Explainers"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Mini Documentaries & Shorts",
+      "description": "Small stories, carefully told.",
+      "tags": [
+        "Mini docs",
+        "Shorts",
+        "Festival cuts"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Product & Promo",
+      "description": "Clean, tactile product imagery and motion.",
+      "tags": [
+        "Stills",
+        "Motion",
+        "E-commerce"
+      ],
+      "image": ""
+    },
+    {
+      "title": "Creative Direction",
+      "description": "The idea, the look and the plan before the camera rolls.",
+      "tags": [
+        "Concept",
+        "Moodboards",
+        "Shot lists"
+      ],
+      "image": ""
+    }
+  ],
+  "about": {
+    "headline": "We are\nSort it",
+    "intro": "We started with a simple belief: most ideas never fail, they just never get properly made. We exist to make them properly. Every project gets a clear plan, a calm set and an edit that earns its runtime.",
+    "image": "",
+    "values": [
+      {
+        "title": "Clarity",
+        "text": "One idea per project, said well. We cut what does not serve it."
+      },
+      {
+        "title": "Craft",
+        "text": "Light, sound, edit and grade done by people who care about the last 5%."
+      },
+      {
+        "title": "Calm",
+        "text": "A relaxed set makes honest footage. We run tight, never loud."
+      }
+    ],
+    "crew": [
+      {
+        "name": "Name Surname",
+        "role": "Role \u2014 Director / DOP / Editor",
+        "image": ""
+      },
+      {
+        "name": "Name Surname",
+        "role": "Role \u2014 Director / DOP / Editor",
+        "image": ""
+      },
+      {
+        "name": "Name Surname",
+        "role": "Role \u2014 Director / DOP / Editor",
+        "image": ""
+      },
+      {
+        "name": "Name Surname",
+        "role": "Role \u2014 Director / DOP / Editor",
+        "image": ""
+      }
+    ]
+  }
+}
