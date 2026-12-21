@@ -25,11 +25,13 @@ Open [http://127.0.0.1:43127](http://127.0.0.1:43127). The dashboard is [http://
 
 ## Free hosting on GitHub
 
-GitHub Pages can host the site and the media for free.
+The site is in [sortit06-ai/sort-it-](https://github.com/sortit06-ai/sort-it-). GitHub Pages hosts the pages and the media for free.
 
-1. Create a GitHub repository and push this project to `main`.
-2. In the repository settings, set Pages to use GitHub Actions.
-3. The included workflow publishes the site after each push.
-4. Open `admin.html` on the Pages URL. On the Publish tab, enter the repository as `owner/name` and a fine-grained GitHub token that can edit repository contents. Save changes to commit the new copy and media.
+1. Push to `main`.
+2. The included workflow enables Pages and publishes the site.
+3. Open the site at [https://sortit06-ai.github.io/sort-it-/](https://sortit06-ai.github.io/sort-it-/).
+4. Open `admin.html` on that URL. On the Publish tab, keep the repository as `sortit06-ai/sort-it-` and enter a fine-grained GitHub token that can edit repository contents. Save changes to commit the new copy and media.
 
 The token stays in the browser. It is not stored in the site files.
+
+If the first deploy fails because Pages is still off, open [Pages settings](https://github.com/sortit06-ai/sort-it-/settings/pages), set Source to GitHub Actions, and re-run the workflow.
