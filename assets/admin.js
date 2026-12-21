@@ -84,7 +84,7 @@ function render() {
   `;
   $("[data-panel=publish]").innerHTML = state.mode === "local"
     ? `<h2>Publish</h2><p class="note">Save changes writes them to this preview immediately. To put the site on free GitHub hosting, create a GitHub repository, push this project, and turn on GitHub Pages. After that, this dashboard can publish edits straight to that repository.</p>`
-    : `<h2>Publish to GitHub</h2><p class="note">GitHub Pages hosts the site and the uploaded media for free. Use a fine-grained token that can edit contents of the site repository.</p>${field("Repository, owner/name", localStorage.repo || "", 'id="repo"')}${field("GitHub token", "", 'id="gh-token" type="password"')}<p class="note">The token stays in this browser. It is not saved into the website.</p>`;
+    : `<h2>Publish to GitHub</h2><p class="note">GitHub Pages hosts the site and the uploaded media for free. Use a fine-grained token that can edit contents of the site repository.</p>${field("Repository, owner/name", localStorage.repo || "sortit06-ai/sort-it-", 'id="repo"')}${field("GitHub token", "", 'id="gh-token" type="password"')}<p class="note">The token stays in this browser. It is not saved into the website.</p>`;
   bindUploads();
   $("#add-project")?.addEventListener("click", () => {
     collect();
